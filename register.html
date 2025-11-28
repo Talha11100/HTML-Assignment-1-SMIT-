@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+</head>
+
+<body>
+    <header>
+        <center>
+            <nav>
+                <table border="1">
+                    <th><img src="Assets/images/Saylani Logo.png" alt="Saylani Logo" width="110px"></th>
+                    <th><a href="index.html"> Home </a></th>
+                    <th><a href="about.html"> About </a></th>
+                    <th><a href="gallery.html"> Gallery </a></th>
+                    <th><a href="media.html"> Media </a></th>
+                    <th><a href="contact.html"> Contact </a></th>
+                    <th><a href="login.html"> Login </a></th>
+                    <th><a href="register.html"> Register </a></th>
+                </table>
+            </nav>
+        </center>
+    </header>
+
+    <hr />
+
+    <main>
+        <center>
+            <h1>Register page</h1>
+
+            <hr />
+
+            <h2>Please register to continue</h2>
+            <p>All the fields are required.</p>
+
+            <hr />
+        </center>
+
+        <fieldset style="width: fit-content; margin: auto;">
+            <legend>Register</legend>
+            <br />
+            <form>
+
+                <label for="fullname">Full Name:</label>
+                <br />
+                <input type="text" name="fullName" id="fullname" placeholder="Full Name" required>
+                <br />
+                <br />
+                <label for="email">Email:</label>
+                <br />
+                <input type="email" name="email" id="email" placeholder="Email" required>
+                <br />
+                <br />
+                <label for="password">Password:</label>
+                <br />
+                <input type="password" name="password" id="password" placeholder="Password" required>
+                <br />
+                <br />
+                <span>Gender:</span>
+                <br />
+                <label for="male">Male:</label>
+                <input type="radio" name="gender" value="male" id="male" >
+                <label for="female">Female:</label>
+                <input type="radio" name="gender" value="female" id="female">
+                <br />
+                <br />
+                <span>Hobbies:</span>
+                <br />
+                <label for="music">Music:</label>
+                <input type="checkbox" name="hobbies" value="music" id="music">
+                <label for="art">Art:</label>
+                <input type="checkbox" name="hobbies" value="art" id="art">
+                <label for="painting">Painting:</label>
+                <input type="checkbox" name="hobbies" value="painting" id="painting">
+                <br />
+                <br />
+                <span>Country:</span>
+                <br />
+                <select>
+                    <option value="pakistan">Pakistan</option>
+                    <option value="united kingdom">United Kingdom</option>
+                    <option value="australia">Australia</option>
+                    <option value="china">China</option>
+                    <option value="qatar">Qatar</option>
+                </select>
+                <br />
+                <br />
+                <label for="dob">DOB:</label>
+                <br />
+                <input type="date" name="Date of birth" id="dob">
+                <br />
+                <br />
+                <label for="choosePhoto">Upload your photo:</label>
+                <br />
+                <input type="file" name="photo" id="choosePhoto">
+                <br />
+                <br />
+                <input type="submit" value="Register">
+                <br />
+                <br />
+                <a href="notauser">Already a user?</a>
+                <br />
+                <br />
+            </form>
+        </fieldset>
+
+        <hr />
+
+    </main>
+    <footer>
+        <center>
+            <p>Copyright &copy; 2025. All rights reserved.</p>
+        </center>
+    </footer>
+</body>
+
+</html>
